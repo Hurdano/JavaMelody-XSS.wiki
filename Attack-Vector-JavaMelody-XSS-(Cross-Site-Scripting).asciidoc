@@ -1,7 +1,8 @@
+------------------------------------------------------------------------------------
 #Discovery Abel Iglesias Iglesias (Hurd4n0)
 #Affected Version: 1.60.0
-#Maybe affected Version: <= 1.72.0
-
+#Maybe affected Version: < = 1.72.0
+------------------------------------------------------------------------------------
 
 
 Request:
