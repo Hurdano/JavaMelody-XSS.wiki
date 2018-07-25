@@ -1,7 +1,6 @@
 ------------------------------------------------------------------------------------
-#Discovery Abel Iglesias Iglesias (Hurd4n0)
-#Affected Version: 1.60.0
-#Maybe affected Version: <= 1.72.0
+#Report MITRE: Abel Iglesias Iglesias (Hurd4n0)
+#Affected Version: 1.59.0 - 1.61.0
 ------------------------------------------------------------------------------------
 
 
