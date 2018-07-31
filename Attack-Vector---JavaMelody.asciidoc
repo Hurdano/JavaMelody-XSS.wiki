@@ -1,6 +1,6 @@
 ------------------------------------------------------------------------------------
 #Discovery and Report MITRE: Abel Iglesias Iglesias (Hurd4n0)
-#Discovery: Omar El Mandour (No CVE assigned)
+#Discovery: Omar El Mandour
 #Affected Version: 1.59.0 - 1.61.0
 ------------------------------------------------------------------------------------
 
